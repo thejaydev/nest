@@ -4,7 +4,6 @@ node_modules/
 # IDE
 /.idea
 /.awcache
-/.vscode
 /.devcontainer
 *.code-workspace
 
@@ -45,3 +44,4 @@ build/config\.gypi
 
 .npmrc
 pnpm-lock.yaml
+config.bat
